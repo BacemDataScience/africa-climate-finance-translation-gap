@@ -1,0 +1,21 @@
+REPRODUCIBILITY PACKAGE REPORT
+==============================
+
+Base directory: D:/Papers/2026/Dhekra
+Scripts found: 33
+Scripts with valid syntax: 33
+Scripts with syntax errors: 0
+Unique packages detected: 18
+Processed datasets copied: 12
+
+Important output files:
+Combined script: D:/Papers/2026/Dhekra/reproducibility_package/R_scripts/00_MASTER_ALL_SCRIPTS_COMBINED.R
+Documentation folder: D:/Papers/2026/Dhekra/reproducibility_package/documentation
+Reproducibility package folder: D:/Papers/2026/Dhekra/reproducibility_package
+
+Check these files before online release:
+1. documentation/script_syntax_check.csv
+2. documentation/package_installation_check.csv
+3. documentation/path_usage_check.csv
+4. documentation/output_files_detected.csv
+5. documentation/recommended_run_order.csv

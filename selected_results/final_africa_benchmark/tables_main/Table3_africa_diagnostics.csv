@@ -1,0 +1,4 @@
+Test,Statistic,p-value,Decision
+Heteroscedasticity test,159.003,9.629999999999999e-32,Robust standard errors required
+Serial correlation test,142.891,6.79e-30,Serial correlation detected; robust SE required
+Hausman test,208.865,2.46e-42,Fixed effects preferred

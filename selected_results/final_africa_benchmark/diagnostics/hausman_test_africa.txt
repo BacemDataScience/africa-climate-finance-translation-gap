@@ -1,0 +1,7 @@
+
+	Hausman Test
+
+data:  formula_main
+chisq = 208.86, df = 6, p-value < 2.2e-16
+alternative hypothesis: one model is inconsistent
+

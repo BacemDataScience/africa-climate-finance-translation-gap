@@ -1,0 +1,4 @@
+group,Observations,Countries,Mean_LnCF,Mean_LnDA,Mean_LnAIR,Mean_LnGBI,Mean_LnIQ,Mean_LnFD,Mean_LnGDP,Mean_LnPOP,Zero_CF_share,Zero_GBI_share
+Africa,1347,52,2.835,2.131,3.438,0.256,3.726,2.702,7.243,16.009,0.595,0.986
+Canada,26,1,0,4.394,4.354,0,4.449,4.752,10.651,17.367,1,1
+China,26,1,0,3.375,4.297,6.685,3.938,4.915,8.713,21.024,1,0.692

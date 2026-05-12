@@ -1,0 +1,7 @@
+
+	Breusch-Godfrey/Wooldridge test for serial correlation in panel models
+
+data:  formula_main
+chisq = 142.89, df = 4, p-value < 2.2e-16
+alternative hypothesis: serial correlation in idiosyncratic errors
+

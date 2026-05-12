@@ -1,0 +1,172 @@
+script,line_number,line_text
+01_clean_wb_internet_users.R,32,write_csv(
+02_clean_wb_fin_depth.R,31,write_csv(
+03_clean_wb_gdp_pc.R,31,write_csv(
+04_clean_wb_population.R,31,write_csv(
+05_clean_wb_trade_pct_gdp.R,31,write_csv(
+06_clean_co2.R,17,write_csv(
+09_clean_ai_all_years.R,49,write_csv(
+11_clean_wgi.R,60,write_csv(
+13_clean_oecd.R,27,write_csv(
+14_clean_green_bonds.R,26,write_csv(
+15_harmonize_country_names.R,83,"write_csv(internet_h, ""D:/Papers/2026/Dhekra/data_processed/internet_users_h.csv"")"
+15_harmonize_country_names.R,84,"write_csv(fin_h,      ""D:/Papers/2026/Dhekra/data_processed/fin_depth_h.csv"")"
+15_harmonize_country_names.R,85,"write_csv(gdp_h,      ""D:/Papers/2026/Dhekra/data_processed/gdp_pc_h.csv"")"
+15_harmonize_country_names.R,86,"write_csv(pop_h,      ""D:/Papers/2026/Dhekra/data_processed/population_h.csv"")"
+15_harmonize_country_names.R,87,"write_csv(trade_h,    ""D:/Papers/2026/Dhekra/data_processed/trade_pct_gdp_h.csv"")"
+15_harmonize_country_names.R,88,"write_csv(co2_h,      ""D:/Papers/2026/Dhekra/data_processed/co2_h.csv"")"
+15_harmonize_country_names.R,89,"write_csv(ai_h,       ""D:/Papers/2026/Dhekra/data_processed/ai_readiness_h.csv"")"
+15_harmonize_country_names.R,90,"write_csv(wgi_h,      ""D:/Papers/2026/Dhekra/data_processed/wgi_h.csv"")"
+15_harmonize_country_names.R,91,"write_csv(oecd_h,     ""D:/Papers/2026/Dhekra/data_processed/oecd_climate_finance_h.csv"")"
+15_harmonize_country_names.R,92,"write_csv(gb_h,       ""D:/Papers/2026/Dhekra/data_processed/green_bonds_h.csv"")"
+16_merge_all_datasets.R,27,write_csv(
+17_build_final_panel.R,70,write_csv(
+18_descriptive_analysis.R,35,write_csv(
+18_descriptive_analysis.R,57,write_csv(
+18_descriptive_analysis.R,78,write.csv(
+19_models_fe_baseline.R,87,"write_csv(tidy_m1, ""D:/Papers/2026/Dhekra/results/fe_model_1.csv"")"
+19_models_fe_baseline.R,88,"write_csv(tidy_m2, ""D:/Papers/2026/Dhekra/results/fe_model_2.csv"")"
+19_models_fe_baseline.R,89,"write_csv(tidy_m3, ""D:/Papers/2026/Dhekra/results/fe_model_3.csv"")"
+19_models_fe_baseline.R,103,capture.output(
+20_models_ai_restricted.R,67,"write_csv(broom::tidy(ai_m1_out), ""D:/Papers/2026/Dhekra/results/ai_model_1.csv"")"
+20_models_ai_restricted.R,68,"write_csv(broom::tidy(ai_m2_out), ""D:/Papers/2026/Dhekra/results/ai_model_2.csv"")"
+21_models_robustness.R,43,"write_csv(broom::tidy(rob1_out), ""D:/Papers/2026/Dhekra/results/robustness_gb_dummy.csv"")"
+21_models_robustness.R,71,"write_csv(broom::tidy(rob2_out), ""D:/Papers/2026/Dhekra/results/robustness_post2015.csv"")"
+21_models_robustness.R,99,"write_csv(broom::tidy(rob3_out), ""D:/Papers/2026/Dhekra/results/robustness_africa_only.csv"")"
+22_model_lagged_fe.R,71,write_csv(
+23_descriptive_plots.R,32,ggsave(
+23_descriptive_plots.R,48,ggsave(
+23_descriptive_plots.R,64,ggsave(
+23_descriptive_plots.R,80,ggsave(
+23_descriptive_plots.R,85,write_csv(
+24_data_diagnostics.R,16,write_csv(
+24_data_diagnostics.R,36,write_csv(
+24_data_diagnostics.R,51,write_csv(
+25_compile_model_outputs.R,19,write_csv(
+26_extended_plots.R,30,ggsave(
+26_extended_plots.R,44,ggsave(
+26_extended_plots.R,69,"  ggsave(filename, p, width = 8, height = 5, dpi = 300)"
+26_extended_plots.R,122,ggsave(
+26_extended_plots.R,136,ggsave(
+26_extended_plots.R,153,ggsave(
+26_extended_plots.R,167,ggsave(
+26_extended_plots.R,188,ggsave(
+26_extended_plots.R,203,ggsave(
+26_extended_plots.R,241,ggsave(
+26_extended_plots.R,271,ggsave(
+26_extended_plots.R,289,ggsave(
+26_extended_plots.R,314,ggsave(
+26_extended_plots.R,328,ggsave(
+26_extended_plots.R,334,"write_csv(group_counts, ""D:/Papers/2026/Dhekra/results/group_counts.csv"")"
+26_extended_plots.R,335,"write_csv(trend_data, ""D:/Papers/2026/Dhekra/results/trend_data.csv"")"
+26_extended_plots.R,336,"write_csv(coverage_df, ""D:/Papers/2026/Dhekra/results/coverage_plot_data.csv"")"
+26_extended_plots.R,337,"write_csv(africa_means, ""D:/Papers/2026/Dhekra/results/africa_country_means.csv"")"
+26_extended_plots.R,338,"write_csv(zero_data, ""D:/Papers/2026/Dhekra/results/zero_shares_over_time.csv"")"
+27_africa_only_visuals.R,45,write_csv(
+27_africa_only_visuals.R,66,ggsave(
+27_africa_only_visuals.R,87,ggsave(
+27_africa_only_visuals.R,109,ggsave(
+27_africa_only_visuals.R,139,ggsave(
+27_africa_only_visuals.R,169,ggsave(
+27_africa_only_visuals.R,194,ggsave(
+27_africa_only_visuals.R,219,ggsave(
+27_africa_only_visuals.R,248,ggsave(
+27_africa_only_visuals.R,277,ggsave(
+27_africa_only_visuals.R,306,ggsave(
+27_africa_only_visuals.R,336,ggsave(
+28_country_level_comparative_visuals.R,28,write_csv(
+28_country_level_comparative_visuals.R,48,ggsave(
+28_country_level_comparative_visuals.R,69,ggsave(
+28_country_level_comparative_visuals.R,90,ggsave(
+29_innovation_master.R,103,write_csv(
+29_innovation_master.R,126,write_csv(
+29_innovation_master.R,145,ggsave(
+29_innovation_master.R,179,write_csv(
+29_innovation_master.R,201,write_csv(
+29_innovation_master.R,220,write_csv(
+29_innovation_master.R,238,ggsave(
+29_innovation_master.R,261,write_csv(
+29_innovation_master.R,283,write_csv(
+29_innovation_master.R,307,ggsave(
+29_innovation_master.R,373,"write_csv(summary_post_paris, file.path(tables_dir, ""summary_post_paris.csv""))"
+29_innovation_master.R,374,"write_csv(summary_china, file.path(tables_dir, ""summary_china.csv""))"
+29_innovation_master.R,375,"write_csv(summary_canada, file.path(tables_dir, ""summary_canada.csv""))"
+29_innovation_master.R,376,"write_csv(summary_africa, file.path(tables_dir, ""summary_africa.csv""))"
+29_innovation_master.R,448,ggsave(
+29_innovation_master.R,456,ggsave(
+29_innovation_master.R,464,ggsave(
+29_innovation_master.R,472,ggsave(
+29_innovation_master.R,518,"write_csv(broom::tidy(robust_fe), file.path(models_dir, ""robust_fe.csv""))"
+29_innovation_master.R,519,"write_csv(broom::tidy(robust_re), file.path(models_dir, ""robust_re.csv""))"
+29_innovation_master.R,548,write_csv(
+29_innovation_master.R,554,capture.output(
+30_prepare_dhekra_section4_beautiful.R,119,"write_csv(df, file.path(out_dir, ""section4_analysis_dataset.csv""))"
+30_prepare_dhekra_section4_beautiful.R,217,"write_csv(table2, file.path(tab_dir, ""Table2_descriptive_statistics.csv""))"
+30_prepare_dhekra_section4_beautiful.R,227,"write_csv(coverage, file.path(tab_dir, ""Figure1_data_coverage_values.csv""))"
+30_prepare_dhekra_section4_beautiful.R,241,"ggsave(file.path(fig_dir, ""Figure1_data_coverage.png""), fig1, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,256,"ggsave(file.path(fig_dir, ""Figure2_distribution_LnCF.png""), fig2, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,268,"ggsave(file.path(fig_dir, ""Figure3_distribution_LnDA.png""), fig3, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,279,"write_csv(baseline_df, file.path(out_dir, ""baseline_AI_restricted_sample.csv""))"
+30_prepare_dhekra_section4_beautiful.R,345,"write_csv(table3, file.path(tab_dir, ""Table3_preliminary_diagnostic_tests.csv""))"
+30_prepare_dhekra_section4_beautiful.R,347,"if (!is.null(hetero_test)) capture.output(hetero_test, file = file.path(diag_dir, ""heteroscedasticity_test.txt""))"
+30_prepare_dhekra_section4_beautiful.R,348,"if (!is.null(serial_test)) capture.output(serial_test, file = file.path(diag_dir, ""serial_correlation_test.txt""))"
+30_prepare_dhekra_section4_beautiful.R,349,"if (!is.null(hausman_test)) capture.output(hausman_test, file = file.path(diag_dir, ""hausman_test.txt""))"
+30_prepare_dhekra_section4_beautiful.R,360,"write.csv(table4_corr, file.path(tab_dir, ""Table4_correlation_matrix.csv""), row.names = TRUE)"
+30_prepare_dhekra_section4_beautiful.R,372,"write_csv(vif_table, file.path(tab_dir, ""Table4_VIF_statistics.csv""))"
+30_prepare_dhekra_section4_beautiful.R,417,"write_csv(table5_long, file.path(tab_dir, ""Table5_baseline_models_long.csv""))"
+30_prepare_dhekra_section4_beautiful.R,418,"write_csv(table5_final, file.path(tab_dir, ""Table5_baseline_estimation_results.csv""))"
+30_prepare_dhekra_section4_beautiful.R,457,"write_csv(table6_long, file.path(tab_dir, ""Table6_mediation_results_long.csv""))"
+30_prepare_dhekra_section4_beautiful.R,458,"write_csv(table6_final, file.path(tab_dir, ""Table6_mediation_results.csv""))"
+30_prepare_dhekra_section4_beautiful.R,474,"write_csv(trend_df, file.path(tab_dir, ""Figures4_to_7_trend_values.csv""))"
+30_prepare_dhekra_section4_beautiful.R,489,"ggsave(file.path(fig_dir, ""Figure4_average_green_bond_issuance.png""), fig4, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,504,"ggsave(file.path(fig_dir, ""Figure5_average_institutional_quality.png""), fig5, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,537,"write_csv(table7_long, file.path(tab_dir, ""Table7_moderation_long.csv""))"
+30_prepare_dhekra_section4_beautiful.R,538,"write_csv(table7_final, file.path(tab_dir, ""Table7_moderation_results.csv""))"
+30_prepare_dhekra_section4_beautiful.R,554,"ggsave(file.path(fig_dir, ""Figure6_average_financial_depth.png""), fig6, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,584,"write_csv(table8_long, file.path(tab_dir, ""Table8_full_mediated_moderation_long.csv""))"
+30_prepare_dhekra_section4_beautiful.R,585,"write_csv(table8_final, file.path(tab_dir, ""Table8_full_mediated_moderation.csv""))"
+30_prepare_dhekra_section4_beautiful.R,601,"ggsave(file.path(fig_dir, ""Figure7_average_digital_adoption.png""), fig7, width = 9, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,693,"write_csv(table9_long, file.path(tab_dir, ""Table9_cross_country_comparative_long.csv""))"
+30_prepare_dhekra_section4_beautiful.R,694,"write_csv(table9_final, file.path(tab_dir, ""Table9_cross_country_comparative.csv""))"
+30_prepare_dhekra_section4_beautiful.R,712,"ggsave(file.path(fig_dir, ""Figure8_distribution_digital_adoption_by_group.png""), fig8, width = 8, height = 5.5, dpi = 300)"
+30_prepare_dhekra_section4_beautiful.R,781,"write_csv(table10_long, file.path(tab_dir, ""Table10_robustness_long.csv""))"
+30_prepare_dhekra_section4_beautiful.R,782,"write_csv(table10_final, file.path(tab_dir, ""Table10_robustness_checks.csv""))"
+30_prepare_dhekra_section4_beautiful.R,815,"writeLines(notes, file.path(notes_dir, ""README_section4_outputs.txt""))"
+31_africa_panel_canada_china_benchmark.R,106,"write_csv(df, file.path(out_dir, ""analysis_dataset_full.csv""))"
+31_africa_panel_canada_china_benchmark.R,107,"write_csv(africa, file.path(out_dir, ""analysis_dataset_africa.csv""))"
+31_africa_panel_canada_china_benchmark.R,187,"write_csv(table2, file.path(tables_main, ""Table2_descriptive_statistics_full_sample.csv""))"
+31_africa_panel_canada_china_benchmark.R,205,"write_csv(desc_group, file.path(tables_sup, ""Supplementary_descriptive_by_group.csv""))"
+31_africa_panel_canada_china_benchmark.R,213,"write_csv(coverage, file.path(tables_main, ""Figure1_data_coverage_values.csv""))"
+31_africa_panel_canada_china_benchmark.R,227,"ggsave(file.path(figures_main, ""Figure1_data_coverage.png""), fig1, width = 9, height = 5.5, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,242,"ggsave(file.path(figures_main, ""Figure2_distribution_LnCF.png""), fig2, width = 9, height = 5.5, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,254,"ggsave(file.path(figures_main, ""Figure3_distribution_LnDA.png""), fig3, width = 9, height = 5.5, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,269,"write_csv(africa_model_df, file.path(out_dir, ""africa_main_model_sample.csv""))"
+31_africa_panel_canada_china_benchmark.R,270,"write_csv(africa_ai_df, file.path(out_dir, ""africa_AI_restricted_sample.csv""))"
+31_africa_panel_canada_china_benchmark.R,326,"write_csv(table3, file.path(tables_main, ""Table3_africa_diagnostics.csv""))"
+31_africa_panel_canada_china_benchmark.R,327,"capture.output(hetero_test, file = file.path(diagnostics_dir, ""heteroscedasticity_test_africa.txt""))"
+31_africa_panel_canada_china_benchmark.R,328,"capture.output(serial_test, file = file.path(diagnostics_dir, ""serial_correlation_test_africa.txt""))"
+31_africa_panel_canada_china_benchmark.R,329,"capture.output(hausman_test, file = file.path(diagnostics_dir, ""hausman_test_africa.txt""))"
+31_africa_panel_canada_china_benchmark.R,340,"write.csv(corr_mat, file.path(tables_main, ""Table4_africa_correlation_matrix.csv""), row.names = TRUE)"
+31_africa_panel_canada_china_benchmark.R,350,"write_csv(vif_table, file.path(tables_main, ""Table4_africa_vif_statistics.csv""))"
+31_africa_panel_canada_china_benchmark.R,374,"write_csv(table5_long, file.path(tables_sup, ""Table5_africa_baseline_models_long.csv""))"
+31_africa_panel_canada_china_benchmark.R,375,"write_csv(table5, file.path(tables_main, ""Table5_africa_baseline_models.csv""))"
+31_africa_panel_canada_china_benchmark.R,410,"write_csv(table6_long, file.path(tables_sup, ""Table6_africa_mediation_long.csv""))"
+31_africa_panel_canada_china_benchmark.R,411,"write_csv(table6, file.path(tables_main, ""Table6_africa_mediation_results.csv""))"
+31_africa_panel_canada_china_benchmark.R,441,"write_csv(table7_long, file.path(tables_sup, ""Table7_africa_moderation_long.csv""))"
+31_africa_panel_canada_china_benchmark.R,442,"write_csv(table7, file.path(tables_main, ""Table7_africa_moderation_results.csv""))"
+31_africa_panel_canada_china_benchmark.R,469,"write_csv(table8_long, file.path(tables_sup, ""Table8_africa_full_model_long.csv""))"
+31_africa_panel_canada_china_benchmark.R,470,"write_csv(table8, file.path(tables_main, ""Table8_africa_full_model.csv""))"
+31_africa_panel_canada_china_benchmark.R,494,"write_csv(table9, file.path(tables_main, ""Table9_canada_china_africa_benchmark_comparison.csv""))"
+31_africa_panel_canada_china_benchmark.R,579,"write_csv(table10_long, file.path(tables_sup, ""Table10_africa_robustness_long.csv""))"
+31_africa_panel_canada_china_benchmark.R,580,"write_csv(table10, file.path(tables_main, ""Table10_africa_robustness_checks.csv""))"
+31_africa_panel_canada_china_benchmark.R,596,"write_csv(trend_bench, file.path(tables_sup, ""Benchmark_trend_values.csv""))"
+31_africa_panel_canada_china_benchmark.R,612,"  ggsave(file.path(figures_main, filename), p, width = 9, height = 5.5, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,636,"ggsave(file.path(figures_main, ""Figure8_digital_adoption_boxplot.png""), fig8, width = 8, height = 5.5, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,659,"ggsave(file.path(figures_main, ""Figure10_africa_country_heatmap_LnCF.png""), fig10, width = 10, height = 9, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,675,"write_csv(africa_country_means, file.path(tables_sup, ""Africa_country_means.csv""))"
+31_africa_panel_canada_china_benchmark.R,686,"write_csv(africa_clusters, file.path(tables_sup, ""Africa_country_clusters.csv""))"
+31_africa_panel_canada_china_benchmark.R,701,"ggsave(file.path(figures_main, ""Figure11_africa_country_clusters.png""), fig11, width = 9, height = 6, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,715,"ggsave(file.path(figures_sup, ""Supp_scatter_africa_LnDA_LnCF.png""), scatter1, width = 9, height = 6, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,728,"ggsave(file.path(figures_sup, ""Supp_scatter_africa_LnIQ_LnCF.png""), scatter2, width = 9, height = 6, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,741,"ggsave(file.path(figures_sup, ""Supp_scatter_africa_LnFD_LnCF.png""), scatter3, width = 9, height = 6, dpi = 300)"
+31_africa_panel_canada_china_benchmark.R,769,"writeLines(notes, file.path(out_dir, ""README_final_strategy.txt""))"

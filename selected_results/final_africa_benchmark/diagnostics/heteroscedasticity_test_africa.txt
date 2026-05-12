@@ -1,0 +1,6 @@
+
+	studentized Breusch-Pagan test
+
+data:  pool_africa
+BP = 159, df = 6, p-value < 2.2e-16
+

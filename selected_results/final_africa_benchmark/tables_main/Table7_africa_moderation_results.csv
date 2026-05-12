@@ -1,0 +1,10 @@
+term,estimate_fmt
+LnDA,-1.457** (0.739)
+LnFD,-2.249*** (0.546)
+LnDA_LnFD,0.594*** (0.209)
+LnGBI,0.044 (0.036)
+LnIQ,1.598 (1.635)
+LnGDP,4.547*** (0.929)
+LnPOP,6.358** (2.771)
+Observations,928
+R-squared,0.178

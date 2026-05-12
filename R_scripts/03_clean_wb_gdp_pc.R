@@ -1,0 +1,34 @@
+library(readr)
+library(dplyr)
+library(tidyr)
+library(janitor)
+
+gdp_raw <- read_csv(
+  "D:/Papers/2026/Dhekra/data_raw/wb_gdp_pc.csv",
+  skip = 4,
+  show_col_types = FALSE
+) %>%
+  clean_names()
+
+year_cols <- names(gdp_raw)[grepl("^x\\d{4}$", names(gdp_raw))]
+
+gdp_clean <- gdp_raw %>%
+  select(country_name, country_code, all_of(year_cols)) %>%
+  pivot_longer(
+    cols = all_of(year_cols),
+    names_to = "year",
+    values_to = "gdp_pc"
+  ) %>%
+  mutate(
+    year = as.integer(sub("^x", "", year))
+  ) %>%
+  rename(
+    country = country_name,
+    iso3 = country_code
+  ) %>%
+  filter(!is.na(gdp_pc))
+
+write_csv(
+  gdp_clean,
+  "D:/Papers/2026/Dhekra/data_processed/gdp_pc_clean.csv"
+)
