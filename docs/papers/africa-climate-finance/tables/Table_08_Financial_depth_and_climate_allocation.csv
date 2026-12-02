@@ -1,0 +1,7 @@
+﻿Specification,FD estimate,SE,Cluster p,Wild p,N,Countries,Holm p
+Full: original credit,-1.758,0.841,0.043,0.108,309,42,0.343
+Full: refreshed credit,-1.712,0.776,0.032,0.061,369,47,0.292
+Full: bank credit,-1.477,0.792,0.069,—,372,48,0.343
+Post-2015: original credit,-1.349,0.753,0.081,0.095,250,40,0.343
+Post-2015: refreshed credit,-1.272,0.695,0.074,0.083,309,47,0.343
+Post-2015: bank credit,-1.236,0.673,0.073,—,309,47,0.343

@@ -1,0 +1,10 @@
+Hypothesis,Assessment,Reason
+H1a,No robust positive association detected,"Baseline, PPML, lag and proxy sensitivity"
+H1b,Inconclusive; short AI panel,"67 retained FE observations, 26 countries"
+H1c,Not adequately testable,Unvalidated certified instrument coverage
+H2a,Not adequately testable,Only 11 overlapping complete country-years
+H2b,No statistically detectable indirect association,All three bootstrap CIs include zero
+H3,Not robustly supported,Six main models and 82 country exclusions; no adjusted significant lag interactions
+RQ4 (formerly H4),"Descriptive comparison, not a slope test",Different coverage and non-equivalent groups
+RQ5,Exploratory; negative financial-depth estimates,All six reference log-share coefficients negative; targeted wild bootstrap tests not significant at 5%
+RQ6,Exploratory; heterogeneous instrument estimates,One displayed amount contrast survives Holm adjustment; alternative outcome evidence statistically uncertain

@@ -1,0 +1,10 @@
+﻿Specification,Interaction,SE,p-value,N,Countries
+Original submitted model,0.594,0.214,0.008,928,49
+Restricted to 2012–2024,1.068,0.579,0.072,484,47
+"Original outcome, matched",0.903,0.409,0.034,284,37
+"Corrected outcome, matched",0.377,0.365,0.308,284,37
+Excluding bond measure,0.377,0.364,0.308,284,37
+Governance in levels,0.381,0.367,0.306,284,37
+Final reconstructed model,0.130,0.325,0.690,310,42
+Original positive-only sample,0.901,0.410,0.035,279,36
+"Corrected outcome, same positive sample",0.423,0.365,0.255,279,36

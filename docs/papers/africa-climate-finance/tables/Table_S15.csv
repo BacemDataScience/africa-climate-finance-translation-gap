@@ -1,0 +1,55 @@
+"variable","group","year_start","year_end","n_years","n_countries","mean","comparable"
+"internet_users_pct","Africa",2012,2024,13,45,29.9059089702121,TRUE
+"internet_users_pct","Canada",2012,2024,13,1,91.1592323184615,TRUE
+"internet_users_pct","China",2012,2024,13,1,63.4274376421165,TRUE
+"internet_users_pct","United States",2012,2024,13,1,85.1510542743452,TRUE
+"internet_users_pct","Germany",2012,2024,13,1,87.9141734470408,TRUE
+"internet_users_pct","France",2012,2024,13,1,83.2228857427711,TRUE
+"inst_quality","Africa",2012,2024,13,54,41.8783660364672,TRUE
+"inst_quality","Canada",2012,2024,13,1,84.1723735410256,TRUE
+"inst_quality","China",2012,2024,13,1,53.5551175307692,TRUE
+"inst_quality","United States",2012,2024,13,1,78.3490167871795,TRUE
+"inst_quality","Germany",2012,2024,13,1,83.9588819564103,TRUE
+"inst_quality","France",2012,2024,13,1,76.769562225641,TRUE
+"fin_depth","Africa",2012,2024,13,25,29.774240691229,TRUE
+"fin_depth","Canada",2012,2024,0,0,,FALSE
+"fin_depth","China",2012,2024,13,1,160.516112423397,TRUE
+"fin_depth","United States",2012,2024,13,1,194.279001948056,TRUE
+"fin_depth","Germany",2012,2024,12,0,,FALSE
+"fin_depth","France",2012,2024,13,1,105.963227232763,TRUE
+"fin_depth_refresh","Africa",2012,2024,13,35,27.0998426755829,TRUE
+"fin_depth_refresh","Canada",2012,2024,0,0,,FALSE
+"fin_depth_refresh","China",2012,2024,13,1,160.52738407107,TRUE
+"fin_depth_refresh","United States",2012,2024,13,1,192.051412550154,TRUE
+"fin_depth_refresh","Germany",2012,2024,12,0,,FALSE
+"fin_depth_refresh","France",2012,2024,13,1,105.963227232763,TRUE
+"bank_credit_pct_gdp","Africa",2012,2024,13,39,25.1949071362329,TRUE
+"bank_credit_pct_gdp","Canada",2012,2024,0,0,,FALSE
+"bank_credit_pct_gdp","China",2012,2024,13,1,160.523819624516,TRUE
+"bank_credit_pct_gdp","United States",2012,2024,13,1,50.5568843701507,TRUE
+"bank_credit_pct_gdp","Germany",2012,2024,12,0,,FALSE
+"bank_credit_pct_gdp","France",2012,2024,13,1,103.741897028296,TRUE
+"broad_money_pct_gdp","Africa",2012,2024,13,36,123.293348118064,TRUE
+"broad_money_pct_gdp","Canada",2012,2024,0,0,,FALSE
+"broad_money_pct_gdp","China",2012,2024,13,1,200.192385571583,TRUE
+"broad_money_pct_gdp","United States",2012,2024,13,1,95.5167656279874,TRUE
+"broad_money_pct_gdp","Germany",2012,2024,0,0,,FALSE
+"broad_money_pct_gdp","France",2012,2024,0,0,,FALSE
+"gdp_pc","Africa",2012,2024,13,51,2533.36803532024,TRUE
+"gdp_pc","Canada",2012,2024,13,1,44034.7923757302,TRUE
+"gdp_pc","China",2012,2024,13,1,9793.7572540008,TRUE
+"gdp_pc","United States",2012,2024,13,1,59465.5991063793,TRUE
+"gdp_pc","Germany",2012,2024,13,1,43003.9182144373,TRUE
+"gdp_pc","France",2012,2024,13,1,37572.6301201699,TRUE
+"population","Africa",2012,2024,13,54,24372836.2207977,TRUE
+"population","Canada",2012,2024,13,1,37296651,TRUE
+"population","China",2012,2024,13,1,1393767692.30769,TRUE
+"population","United States",2012,2024,13,1,327420602.692308,TRUE
+"population","Germany",2012,2024,13,1,82391044.7692308,TRUE
+"population","France",2012,2024,13,1,67173136.9230769,TRUE
+"ai_readiness","Africa",2022,2024,3,52,31.9207758012179,TRUE
+"ai_readiness","Canada",2022,2024,3,1,77.5444508,TRUE
+"ai_readiness","China",2022,2024,3,1,71.2632297366667,TRUE
+"ai_readiness","United States",2022,2024,3,1,85.8498970433333,TRUE
+"ai_readiness","Germany",2022,2024,3,1,74.9337959666667,TRUE
+"ai_readiness","France",2022,2024,3,1,77.0719615633333,TRUE

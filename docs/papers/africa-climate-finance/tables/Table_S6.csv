@@ -1,0 +1,4 @@
+"spec","term","estimate","bootstrap_se","lower","upper","N","countries","attempted","valid","failed","status"
+"primary","indirect",-0.000585635912498751,0.023209923194001,-0.0452095253860341,0.0566548005827936,67,26,1999,1999,0,"Exploratory percentile CI"
+"log_scale","indirect",0.0514835355058957,0.739956246896999,-1.649510436117,1.28671862309615,67,26,1999,1999,0,"Exploratory percentile CI"
+"reduced_controls","indirect",-0.00052978242750874,0.0210203759130223,-0.0451970622058289,0.048917105983599,67,26,1999,1999,0,"Exploratory percentile CI"

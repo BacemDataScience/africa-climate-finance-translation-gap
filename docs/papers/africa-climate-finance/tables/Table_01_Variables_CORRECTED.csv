@@ -1,0 +1,17 @@
+﻿Symbol,Operational definition,Source or indicator code,Unit,Model transformation
+CF,Private climate finance mobilisation through official development finance interventions,OECD DSD_MOB@DF_MOBILISATION v1.1; ALLD/1000/_T/120/Q/USD/6,Constant USD million,ln(1+CF); level in PPML; ln(CF) in matched extensions
+DA,Individuals using the Internet,WDI IT.NET.USER.ZS,% of population,ln(1+DA)
+FD,Domestic credit to private sector (reference data vintage),WDI FS.AST.PRVT.GD.ZS,% of GDP,ln(1+FD)
+IQ,"Arithmetic mean of government effectiveness, regulatory quality and rule of law","World Bank WGI, GE/RQ/RL scores",0–100,Level; ln(1+IQ) sensitivity
+AIR,"Government AI Readiness Index, 2022–2024",Oxford Insights,0–100,Level; ln(1+AIR) sensitivity
+GDP,GDP per capita,WDI NY.GDP.PCAP.KD,Constant 2015 USD,ln(GDP)
+POP,Total population,WDI SP.POP.TOTL,Persons,ln(POP)
+GBI,"Candidate certified-bond records, coverage audit only",Climate Bonds Initiative certified listing,Candidate record count,Not used as a regression variable
+V,Climate vulnerability component,ND-GAIN 2026 country index,Original scale 0–1,10 × vulnerability
+TF,Total private development finance mobilisation,"OECD same dimensions as CF, FLOW_TYPE=100",Constant USD million,"ln(TF), positive paired amounts"
+S,Climate allocation share: CF/TF,Constructed from matched OECD series,"Fraction (0,1]",ln(S); fractional logit using S
+FD_refresh,Domestic credit to private sector (refreshed vintage),WDI FS.AST.PRVT.GD.ZS,% of GDP,ln(1+FD_refresh)
+FD_bank,Domestic credit to private sector by banks,WDI FD.AST.PRVT.GD.ZS,% of GDP,ln(1+FD_bank)
+FD_money,Broad money,WDI FM.LBL.BMNY.GD.ZS,% of GDP,ln(1+FD_money)
+CRDF,Climate-related development finance commitments,OECD CRDF recipient-perspective workbooks,Constant 2024 USD million,ln(CRDF) for positive recorded amounts
+Mechanism amounts,Climate and total mobilisation by instrument,OECD mechanism-specific MEASURE codes; same other dimensions,Constant USD million,"Natural logs of positive amounts, shares and matched log ratios"

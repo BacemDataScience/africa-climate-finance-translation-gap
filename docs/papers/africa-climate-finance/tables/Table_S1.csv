@@ -1,0 +1,5 @@
+"test","statistic","df","p","scope"
+"BP_pooled",7.98291735154251,5,"0.157","Breusch-Pagan test on pooled OLS; not a panel-specific robust test"
+"Hausman_classical",23.0877594038589,5,"<0.001","Classical country FE versus RE; same sample; assumes conventional covariance conditions"
+"BG_order1",1.043227329158,1,"0.307","Panel serial correlation diagnostic on two-way FE; order 1"
+"CD",-2.19745140106134,,"0.028","Pesaran cross-sectional dependence diagnostic; unbalanced panel"

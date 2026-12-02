@@ -1,0 +1,7 @@
+﻿Specification,DA estimate,SE,p-value,Holm p,N,Countries
+Full: original credit,4.266,1.057,0.0017,0.0198,60,13
+Full: refreshed credit,3.439,1.191,0.0113,0.0930,73,16
+Full: bank credit,3.392,1.157,0.0103,0.0930,73,16
+Post-2015: original credit,4.938,1.453,0.0059,0.0653,52,12
+Post-2015: refreshed credit,3.594,1.939,0.0850,0.5572,65,15
+Post-2015: bank credit,3.438,1.996,0.1070,0.5572,65,15

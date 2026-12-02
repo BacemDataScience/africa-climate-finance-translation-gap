@@ -1,0 +1,11 @@
+"model","term","N","countries","observed_t","B","valid","p","holm_all"
+"share_full_original","FD",309,42,-2.08982928160778,1999,1999,0.108,0.675
+"share_full_refresh","FD",369,47,-2.20598560434038,1999,1999,0.061,0.61
+"share_post2015_original","FD",250,40,-1.78987446345334,1999,1999,0.095,0.675
+"share_post2015_refresh","FD",309,47,-1.83085495375717,1999,1999,0.083,0.675
+"contrast_full_original_allocation_share","DA",60,13,1.45292465000381,1999,1999,0.3615,1
+"contrast_full_refresh_allocation_share","DA",73,16,1.11210817367506,1999,1999,0.4545,1
+"contrast_post2015_original_allocation_share","DA",52,12,3.27807288376363,1999,1999,0.3245,1
+"contrast_post2015_refresh_allocation_share","DA",65,15,1.87694656147091,1999,1999,0.45,1
+"creditline_original_credit_mix","DA:FD",79,16,-1.80080588041069,1999,1999,0.3435,1
+"creditline_refresh_credit_mix","DA:FD",90,19,-2.77321466211645,1999,1999,0.075,0.675
